@@ -1,0 +1,3 @@
+-keepattributes *Annotation*, InnerClasses
+-dontwarn io.ktor.**
+-keepclassmembers class com.madar.pulsepitch.data.model.** { *; }
