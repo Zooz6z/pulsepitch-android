@@ -71,7 +71,7 @@ class EspnApiService(
                 else -> MatchState.UPCOMING
             }
             val shortDetail = status.type.shortDetail.ifBlank { status.displayClock }
-            val minute = Regex("(\d+)").find(status.displayClock.ifBlank { shortDetail })?.groupValues?.get(1)?.toIntOrNull() ?: 0
+            val minute = Regex("(\\d+)").find(status.displayClock.ifBlank { shortDetail })?.groupValues?.get(1)?.toIntOrNull() ?: 0
             val slug = ev.league?.slug?.ifBlank { null } ?: if (leagueSlug == "all") "eng.1" else leagueSlug
 
             LiveMatch(
